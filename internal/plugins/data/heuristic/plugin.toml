@@ -1,0 +1,8 @@
+name = "heuristic"
+version = "0.1.0"
+description = "Phrase-based heuristic scorer for common LLM cliches and spam phrases."
+protocol_version = 1
+entrypoint = ["uv", "run", "--quiet", "--project", ".", "python", "src/sieve_heuristic/__main__.py"]
+supports = ["describe", "score_batch"]
+requires_model = false
+tags = ["heuristic", "text", "llm", "spam"]

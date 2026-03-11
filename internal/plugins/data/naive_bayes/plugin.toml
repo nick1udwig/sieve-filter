@@ -1,0 +1,8 @@
+name = "naive-bayes"
+version = "0.1.0"
+description = "Trainable multinomial naive Bayes text scorer."
+protocol_version = 1
+entrypoint = ["uv", "run", "--quiet", "--project", ".", "python", "src/sieve_naive_bayes/__main__.py"]
+supports = ["describe", "score_batch", "train", "eval"]
+requires_model = true
+tags = ["trainable", "text", "bayes"]
